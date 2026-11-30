@@ -1,0 +1,15 @@
+# Teepee Tuition Centre website
+
+Website for Teepee Tuition Centre, Chalappuram, Nadapuram. Online and offline classes, KG to Class 12.
+Available in English and Malayalam. Every enquiry button opens WhatsApp (8113849496) with a prefilled message.
+
+It is a single self-contained file: `index.html` (no build step, no dependencies except Google Fonts).
+
+## Publish with GitHub Pages
+1. Create a new repository on GitHub and upload these files (or push them).
+2. Go to Settings > Pages.
+3. Under "Build and deployment", choose "Deploy from a branch", select `main` and `/ (root)`, then Save.
+4. After a minute the site is live at `https://<your-username>.github.io/<repository-name>/`.
+
+## Editing
+Open `index.html` in any text editor. Phone number, text and Malayalam translations are inside the file.
