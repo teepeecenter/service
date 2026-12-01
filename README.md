@@ -17,3 +17,8 @@ Open `index.html` in any text editor. Phone number, text and Malayalam translati
 ## Attendance page
 The Attendance page saves data in a Google Sheet. Follow SETUP-GUIDE.txt (separate download), then paste the web app URL
 into `attendance-config.js`. Do not put the teacher PIN in this repository.
+
+## Sharing preview
+`og-image.jpg` is the picture shown when the link https://teepeecenter.github.io/service/ is shared on WhatsApp, Facebook and other apps.
+Keep it in the same folder as `index.html`. If you change the picture or text, refresh the preview cache at
+https://developers.facebook.com/tools/debug/ (WhatsApp uses the same preview).
