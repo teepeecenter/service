@@ -13,3 +13,7 @@ It is a single self-contained file: `index.html` (no build step, no dependencies
 
 ## Editing
 Open `index.html` in any text editor. Phone number, text and Malayalam translations are inside the file.
+
+## Attendance page
+The Attendance page saves data in a Google Sheet. Follow SETUP-GUIDE.txt (separate download), then paste the web app URL
+into `attendance-config.js`. Do not put the teacher PIN in this repository.
